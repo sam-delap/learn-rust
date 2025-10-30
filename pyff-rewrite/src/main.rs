@@ -36,7 +36,7 @@ fn team_loop(filename: &str, mut teams: Vec<&str>) {
         println!("Gathered response {trimmed_response} from the user.");
         if trimmed_response != "y" {
             println!("The responses are not equal");
-            continue
+            continue;
         }
 
         print!("Do you need to do team-level projects for team {team_name}? ");

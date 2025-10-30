@@ -3,8 +3,7 @@ use chrono::{DateTime, Local};
 #[derive(Debug)]
 struct Team<'a> {
     team_name: &'a str,
-    current_year: DateTime<Local>
-
+    current_year: DateTime<Local>,
 }
 
 pub fn project_team(team_name: &str) {
